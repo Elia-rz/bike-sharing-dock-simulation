@@ -1,0 +1,52 @@
+{
+  "implementation": "Revised model; see docs/MODEL_REVIEW.md",
+  "base_seed": 42,
+  "replications_per_capacity": 100,
+  "dock_counts": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "base_config": {
+    "num_docks": 14,
+    "initial_bikes": null,
+    "rental_mean_minutes": 56.92,
+    "return_mean_minutes": 56.27,
+    "horizon_minutes": 44640,
+    "rental_patience_minutes": 5.0,
+    "observation_interval_minutes": 10.0
+  },
+  "initialization": "Each station starts full; initial_bikes=None means num_docks.",
+  "confidence_level": 0.99,
+  "trajectory": {
+    "num_docks": 14,
+    "seed": 42,
+    "metrics": {
+      "rental_arrivals": 757,
+      "return_arrivals": 779,
+      "completed_rentals": 732,
+      "completed_returns": 732,
+      "abandoned_rentals": 25,
+      "pending_rentals": 0,
+      "pending_returns": 47,
+      "final_bikes": 14,
+      "rental_service_fraction": 0.9669749009247027,
+      "mean_rental_wait_minutes": 0.0,
+      "mean_return_wait_minutes": 1105.7145994643165,
+      "sampled_mean_dock_occupancy": 0.890072964669739,
+      "sampled_mean_rental_queue": 0.00246415770609319,
+      "sampled_mean_return_queue": 19.711469534050178
+    }
+  },
+  "python": "3.12.16",
+  "dependencies": {
+    "simpy": "4.1.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}
