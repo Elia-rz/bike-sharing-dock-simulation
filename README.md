@@ -111,10 +111,3 @@ The report attributes its input data to March 2023 Citi Bike trip records. The s
 
 The report's 16-dock recommendation and historical validation intervals are retained as **original course findings**. They should be interpreted alongside the [review of the original implementation](docs/MODEL_REVIEW.md). No cost function, service target, or formal optimization criterion is imposed by the revised implementation.
 
-## Author and reuse
-
-Elia Rezaeian — Stevens Institute of Technology.
-
-The original notebook, spreadsheet, and report are preserved for attribution and comparison. No open-source license has been selected for this repository; choose one before granting broader reuse rights. Source data retain their original provider's terms.
-
-For upload instructions and suggested repository text, see [GITHUB_SETUP.md](GITHUB_SETUP.md).
